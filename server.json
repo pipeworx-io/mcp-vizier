@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.pipeworx-io/vizier",
   "title": "Vizier",
-  "description": "CDS VizieR — astronomical catalogue server (tens of thousands of catalogues)",
-  "version": "0.1.0",
+  "description": "VizieR MCP — CDS astronomical catalogue access.",
+  "version": "0.1.1",
   "websiteUrl": "https://pipeworx.io/packs/vizier",
   "repository": {
     "url": "https://github.com/pipeworx-io/mcp-vizier",
