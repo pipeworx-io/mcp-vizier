@@ -1,6 +1,6 @@
 {
   "name": "@pipeworx/mcp-vizier",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "VizieR MCP — CDS astronomical catalogue access.",
   "type": "module",
   "main": "lib/index.js",
@@ -27,7 +27,7 @@
     "mode": "gateway",
     "slug": "vizier",
     "gatewaySlug": "vizier",
-    "sourceHash": "v1-16ea748f89acaa53a9f06a45eb108d4e0e3ef70370696f82a2f123524aec2ea2",
-    "sourceCommit": "98853f34516646cb7c4c1460f09249b262c0269e"
+    "sourceHash": "v1-5a8ba0f5438a1ba5c8d95f99b969f4c4d2aa176875534bc9b5cf9da336ecf86d",
+    "sourceCommit": "ca52e7ed1e1ccad897c2da1b0fa105edc0bc3b2e"
   }
 }
